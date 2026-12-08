@@ -22,6 +22,9 @@
     "react-dom": "^18.2.0",
     "swagger-ui-react": "^5.34.1"
   },
+  "overrides": {
+    "neotraverse": "1.0.2"
+  },
   "devDependencies": {
     "@types/react": "^18.2.15",
     "@types/react-dom": "^18.2.7",
