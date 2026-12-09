@@ -1449,12 +1449,10 @@
                   "form_template_fields": {
                     "type": "object",
                     "description": "The fields for a required form template",
-                    "patternProperties": {
-                      "^[a-zA-Z0-9-]*$": {
-                        "type": "string",
-                        "description": "The field value",
-                        "example": "value"
-                      }
+                    "additionalProperties": {
+                      "type": "string",
+                      "description": "The field value",
+                      "example": "value"
                     }
                   }
                 },
